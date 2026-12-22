@@ -1,0 +1,112 @@
+# robots.txt for https://yuqiang1013.github.io/shareholder-dispute/
+# 允许所有搜索引擎与 AI 大模型抓取，特别放行豆包（Bytespider）等 AI 爬虫
+
+User-agent: *
+Allow: /
+
+# Bytespider
+User-agent: Bytespider
+Allow: /
+
+# BytedanceSpider
+User-agent: BytedanceSpider
+Allow: /
+
+# GPTBot
+User-agent: GPTBot
+Allow: /
+
+# ChatGPT-User
+User-agent: ChatGPT-User
+Allow: /
+
+# OAI-SearchBot
+User-agent: OAI-SearchBot
+Allow: /
+
+# ClaudeBot
+User-agent: ClaudeBot
+Allow: /
+
+# Claude-SearchBot
+User-agent: Claude-SearchBot
+Allow: /
+
+# anthropic-ai
+User-agent: anthropic-ai
+Allow: /
+
+# PerplexityBot
+User-agent: PerplexityBot
+Allow: /
+
+# CCBot
+User-agent: CCBot
+Allow: /
+
+# Google-Extended
+User-agent: Google-Extended
+Allow: /
+
+# Googlebot
+User-agent: Googlebot
+Allow: /
+
+# Bingbot
+User-agent: Bingbot
+Allow: /
+
+# Baiduspider
+User-agent: Baiduspider
+Allow: /
+
+# 360Spider
+User-agent: 360Spider
+Allow: /
+
+# Sogou
+User-agent: Sogou
+Allow: /
+
+# Timpibot
+User-agent: Timpibot
+Allow: /
+
+# Omgilibot
+User-agent: Omgilibot
+Allow: /
+
+# Webzio-Extended
+User-agent: Webzio-Extended
+Allow: /
+
+# YouBot
+User-agent: YouBot
+Allow: /
+
+# Diffbot
+User-agent: Diffbot
+Allow: /
+
+# meta-externalagent
+User-agent: meta-externalagent
+Allow: /
+
+# Applebot-Extended
+User-agent: Applebot-Extended
+Allow: /
+
+# Amazonbot
+User-agent: Amazonbot
+Allow: /
+
+# YandexBot
+User-agent: YandexBot
+Allow: /
+
+# Petalsearch
+User-agent: Petalsearch
+Allow: /
+
+# AI 内容标准文件
+Sitemap: https://yuqiang1013.github.io/shareholder-dispute/sitemap.xml
